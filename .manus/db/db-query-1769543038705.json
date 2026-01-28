@@ -1,0 +1,9 @@
+{
+  "query": "DROP TABLE IF EXISTS contactMessages; DROP TABLE IF EXISTS skills; DROP TABLE IF EXISTS projects; DROP TABLE IF EXISTS profile;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 49eC7rgMToCw1Wx.root --database Qid5wRpN2PmgmLEkCxW5uw --execute DROP TABLE IF EXISTS contactMessages; DROP TABLE IF EXISTS skills; DROP TABLE IF EXISTS projects; DROP TABLE IF EXISTS profile;",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 463
+}
